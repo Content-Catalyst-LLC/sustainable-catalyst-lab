@@ -15,8 +15,8 @@ final class SC_Lab_Graph_Studio_Shared_Network_SC019 {
     const VERSION = '0.1.0';
     const FEATURE = 'SC-019/graph-studio-shared-network';
     const OPTION = 'sc_lab_shared_network_renderer_enabled';
-    const VENDOR = 'assets/vendor/sc-shared-research-graph/';
-    const LOCK = 'assets/vendor/sc-shared-research-graph/SHARED_GRAPH_RUNTIME_LOCK.json';
+    const VENDOR = 'assets/lib/sc-shared-research-graph-3.84.0/';
+    const LOCK = 'assets/lib/sc-shared-research-graph-3.84.0/SHARED_GRAPH_RUNTIME_LOCK.json';
     const JS = 'assets/js/modules/graph-studio-shared-network-sc019.js';
 
     private static $verified = null;

@@ -30,3 +30,4 @@ jobs:
       - run: scripts/test_fig04_maplibre.sh
         env:
           CHROME_BIN: google-chrome
+      - run: scripts/test_shared_network_sc019.sh

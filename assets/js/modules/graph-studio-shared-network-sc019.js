@@ -4,7 +4,7 @@
  * owns traversal (all / upstream / downstream / focus), the context-aware relation filter, layouts, selection and
  * per-project presentation-state persistence. This module only maps the subgraph Graph Studio selects to the
  * shared contract (sc-shared-research-graph/1.0, revision 1.1) and asks the authoritative shared runtime (vendored,
- * see assets/vendor/sc-shared-research-graph/SHARED_GRAPH_RUNTIME_LOCK.json) to draw it. Selections made in the
+ * see assets/lib/sc-shared-research-graph-3.84.0/SHARED_GRAPH_RUNTIME_LOCK.json) to draw it. Selections made in the
  * shared view are sent back to Graph Studio (selectNode / selectEdge), which persists them as before.
  *
  * Off unless the WordPress option and filter enable it (PHP loader) or, for local review, the page sets

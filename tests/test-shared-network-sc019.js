@@ -8,7 +8,7 @@ const A = require(path.join(root, 'assets/js/modules/graph-studio-shared-network
 function ok(value, message) { if (!value) { console.error('FAIL - ' + message); process.exit(1); } }
 
 // 1. The vendored runtime is byte-identical to the lock (the authoritative copy lives in the Workspace package).
-const vdir = path.join(root, 'assets/vendor/sc-shared-research-graph');
+const vdir = path.join(root, 'assets/lib/sc-shared-research-graph-3.84.0');
 const lock = JSON.parse(fs.readFileSync(path.join(vdir, 'SHARED_GRAPH_RUNTIME_LOCK.json'), 'utf8'));
 ok(lock.schema === 'sc-shared-research-graph-runtime-lock/1.0' && lock.decision === 'SC-019', 'lock schema and decision');
 for (const f of lock.files) {
