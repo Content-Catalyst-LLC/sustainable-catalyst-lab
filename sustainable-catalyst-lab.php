@@ -609,6 +609,10 @@ SC_Lab_Graph_Studio_Plotly_Preview_FIG02A::init();
 require_once plugin_dir_path(__FILE__) . 'includes/class-sc-lab-graph-studio-figure-bundle-renderer.php';
 SC_Lab_Graph_Studio_Figure_Bundle_Renderer::init();
 
+// SC-019 — Graph Studio provenance drawn with the shared research graph runtime (vendored, lock-verified); default off.
+require_once plugin_dir_path(__FILE__) . 'includes/class-sc-lab-graph-studio-shared-network-sc019.php';
+SC_Lab_Graph_Studio_Shared_Network_SC019::init();
+
 // SC-FIG-04.1 — refuse an incompatible Research bridge (0.3.x pins Lab 0.163.1.7). Registered before the
 // Lab activation hook so a refused activation changes nothing.
 require_once plugin_dir_path(__FILE__) . 'includes/class-sc-lab-plugin-compatibility-fig041.php';
